@@ -18,7 +18,7 @@ export default function Login() {
         <div className="auth-card">
             <div className="auth-logo">D</div>
             <h1 className="auth-title">Welcome Back</h1>
-            <p className="auth-subtitle">Sign in to your DigiFi account</p>
+            <p className="auth-subtitle">Sign in to your CubeLoan360 account</p>
 
             <form onSubmit={handleSubmit}>
                 <div className="form-group">

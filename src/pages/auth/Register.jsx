@@ -15,7 +15,7 @@ export default function Register() {
         <div className="auth-card">
             <div className="auth-logo">D</div>
             <h1 className="auth-title">Create Account</h1>
-            <p className="auth-subtitle">Set up your organization on DigiFi</p>
+            <p className="auth-subtitle">Set up your organization on CubeLoan360</p>
 
             <form onSubmit={handleSubmit}>
                 <div className="form-group">

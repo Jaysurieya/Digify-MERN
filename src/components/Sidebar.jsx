@@ -53,7 +53,7 @@ export default function Sidebar({ collapsed, onToggle }) {
         <aside className={`sidebar ${collapsed ? 'collapsed' : ''}`}>
             <div className="sidebar-brand">
                 <div className="brand-icon">D</div>
-                <span className="brand-name">DigiFi</span>
+                <span className="brand-name">CubeLoan360</span>
             </div>
 
             <nav className="sidebar-nav">
